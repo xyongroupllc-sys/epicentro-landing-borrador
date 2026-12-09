@@ -9,8 +9,8 @@ Epicentro Financiero es una plataforma que integra cuatro herramientas para anal
 ## Herramientas
 
 - [Portafolios Builder](https://portafoliosbuilder.epicentrofinanciero.net): Crea un perfil, un posible portafolio y su distribución. Por créditos.
-- [LC Market Scanner](https://lcmarketscanner.epicentrofinanciero.net): Solo monitorea. Monitoreo con estrategia DCA (costo promedio) que indica con colores el momento del activo. Por suscripción.
-- [Capital Planner Starter](https://capital-planner.epicentrofinanciero.net/): Distribuye el capital según tu estrategia. Por suscripción.
+- [LC Market Scanner](https://lcmarketscanner.epicentrofinanciero.net): Solo monitorea. Monitoreo con estrategia DCA (costo promedio) que indica con colores el momento del activo. Por membresía.
+- [Capital Planner](https://capital-planner.epicentrofinanciero.net/): Distribuye el capital según tu estrategia. Por membresía.
 - [myRealRoi](https://myrealroi.epicentrofinanciero.net): Muestra el rendimiento real de tus inversiones. Pago único de $12.99.
 
 ## Cómo funciona
